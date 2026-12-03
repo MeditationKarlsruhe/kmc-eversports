@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+## [2.2.4] - 2026-12-03
+
 ### Fixed
 
 - "Cache leeren" only deleted the plugin transients, so pages served from the WP-Optimize page cache kept showing stale Eversports data, e.g. replaced images on /retreats/. `AdminPage::handleClearCache` now also calls `wpo_cache_flush()` when WP-Optimize is active (#86)
