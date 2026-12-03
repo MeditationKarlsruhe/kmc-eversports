@@ -140,6 +140,10 @@ final class AdminPage
         check_admin_referer(self::NONCE_CLEAR);
         delete_transient(EversportsClient::ACTIVITIES_TRANSIENT_KEY);
         delete_transient(EversportsClient::GROUPS_TRANSIENT_KEY);
+        // WP-Optimize page cache holds rendered HTML with the old data; optional third-party plugin.
+        if (function_exists('wpo_cache_flush')) {
+            wpo_cache_flush();
+        }
         wp_safe_redirect(admin_url('options-general.php?page=kmc-eversports&kmc_cache_cleared=1'));
         exit;
     }

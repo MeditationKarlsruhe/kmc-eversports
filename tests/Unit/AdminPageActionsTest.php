@@ -105,6 +105,7 @@ final class AdminPageActionsTest extends TestCase
         Functions\expect('delete_transient')
             ->once()
             ->with(EversportsClient::GROUPS_TRANSIENT_KEY);
+        Functions\expect('wpo_cache_flush')->once();
         Functions\expect('wp_safe_redirect')
             ->once()
             ->andThrow(new \RuntimeException('redirect'));
