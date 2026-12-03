@@ -202,8 +202,8 @@ Der `EversportsClient` legt API-Antworten als WordPress-Transient zwischen.
 npx wp-env run cli wp transient delete --all
 ```
 
-**Im WordPress-Admin:** *Einstellungen → KMC Eversports → „Cache leeren"*. Ohne Zutun läuft
-der Cache automatisch ab.
+**Im WordPress-Admin:** *Einstellungen → KMC Eversports → „Cache leeren"*. Ist WP-Optimize
+aktiv, wird dabei auch dessen Seiten-Cache geleert. Ohne Zutun läuft der Cache automatisch ab.
 
 ---
 

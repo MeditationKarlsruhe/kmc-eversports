@@ -19,8 +19,8 @@ den Kursplan-Seiten an. Auf der Website selbst muss nichts nachgepflegt werden.
 
 - Änderungen in Eversports erscheinen spätestens nach einer Stunde auf der Website
   (Zwischenspeicher, „Cache").
-- Zusätzlich nutzt die Website ein Seiten-Cache-Plugin (WP-Optimize). Wenn eine Änderung auch
-  nach einer Stunde nicht sichtbar ist, muss ggf. auch dieser Cache geleert werden (siehe unten).
+- Zusätzlich nutzt die Website ein Seiten-Cache-Plugin (WP-Optimize). Der Knopf „Cache leeren"
+  leert beide Caches (siehe unten).
 - Angezeigt werden die Termine der nächsten 52 Wochen, nach dem nächsten Termin sortiert.
 
 ### Kurse auf einer Seite einbinden
@@ -45,7 +45,7 @@ ausgewählt, wird auf der Website aber nicht mehr angezeigt. Er kann einfach abg
 
 | Beobachtung | Was tun |
 |---|---|
-| Eine Änderung aus Eversports fehlt nach über einer Stunde noch | Im WordPress-Admin *Einstellungen → KMC Eversports* → „Cache leeren" klicken. Danach im WP-Optimize-Menü den Seiten-Cache leeren und die Seite neu laden. |
+| Eine Änderung aus Eversports fehlt nach über einer Stunde noch | Im WordPress-Admin *Einstellungen → KMC Eversports* → „Cache leeren" klicken (leert auch den Seiten-Cache von WP-Optimize) und die Seite neu laden. Hilft das nicht, zusätzlich im WP-Optimize-Menü den Seiten-Cache leeren. |
 | Die Kursliste ist auf einer Seite komplett leer | Erst „Cache leeren" wie oben versuchen. Das Plugin zeigt bei Fehlern absichtlich nichts an anstatt einer Fehlermeldung, das muss im Code überprüft werden. |
 | Im Editor erscheint beim Element ein roter Hinweis „Kursliste nicht ladbar" | Möglicherweise ist der Eversports-Zugang (API-Token) abgelaufen oder ungültig. Aktuelles Token bei Eversports erfragen und in *Einstellungen → KMC Eversports → Eversports API-Token* eintragen. Die bestehende Kursauswahl bleibt beim Speichern erhalten. |
 | Das Element „Eversports Events" fehlt im Layout Builder | Das kann nach einem Update des Themes Enfold vorkommen und benötigt eine Anpassung des Plugins. |
